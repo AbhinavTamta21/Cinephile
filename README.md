@@ -46,7 +46,7 @@ All movie metadata, images, and related assets belong to their respective owners
 
 For development-related inquiries or collaboration discussions:
 
-**Email:** _[add your contact email here]_
+**Email:** _tamtaabhinav@gmail.com_
 
 ---
 
